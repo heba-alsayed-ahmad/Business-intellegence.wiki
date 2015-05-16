@@ -1,0 +1,11 @@
+ublished by Peter Bouda at Seg 04 Novembro 2013 in Language.
+
+### ## # 1. 1. ``_**_**Pressagio is a predictive text library that I am currently working on. It is written in Python and I started this project as a pure Python port of the amazing presage library. The original idea was to implement text prediction on mobile phones for under-resourced languages like Bavarian or Sorbian, but pressagio could of course be used for any language for which some corpus is available. You can try out an online demo of the text prediction on the Poio website.**_**_``
+### ## # ***
+
+
+1. 1. ``_**_**Here is a short introduction how to build an n-gram model for a language that you want to support via pressagio. First, you have to prepare some text file that contains raw text, without markup or any other content. A good example is the output of the Wikipedia to GrAF conversion that I described a few weeks ago. The GrAF package contains a .txt file that we will use for the tutorial in this post.**_**_``
+
+Build the n-gram model
+
+We will build and store an n-gram model to allow text pr
